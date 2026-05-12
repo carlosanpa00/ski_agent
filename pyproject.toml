@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ski-agent-pro"
+version = "0.1.0"
+description = "Intelligent agent for planning ski trips"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp",
+    "httpx",
+    "rich",
+    "beautifulsoup4",
+]
+
+[project.scripts]
+ski-agent = "ski_agent_pro.server:main"
